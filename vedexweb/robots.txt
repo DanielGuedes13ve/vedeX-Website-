@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vedexbridge.netlify.app/sitemap.xml
